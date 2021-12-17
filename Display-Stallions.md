@@ -1,1 +1,1 @@
-This page shows the list of all stallions and offers a way to update and delete them
+This page shows the list of all stallions and offers a way to [[update|Update Stallion]] and delete them
