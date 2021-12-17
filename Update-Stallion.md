@@ -1,0 +1,1 @@
+Form to update a stallions details. Can edit stallion information for the chosen stallion
