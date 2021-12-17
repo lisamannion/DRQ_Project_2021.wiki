@@ -1,0 +1,1 @@
+Form to add a new stallion. Add registered name, year of birth and URL to photo of stallion
